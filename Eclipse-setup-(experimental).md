@@ -36,7 +36,7 @@ Drake-distro includes an [Eclipse](http://www.eclipse.org/home/index.php) projec
 ### Importing formatter settings
 1. Right click on the drake-distro project and click Properties.
 1. Navigate to C/C++ General > Formatter.
-1. Click Import... Select `eclipse-formatter-settings.xml` and click Open.
+1. Click Import... Select `eclipse/eclipse-formatter-settings.xml` and click Open.
 1. Click OK.
 
 ### Building Drake from Eclipse
