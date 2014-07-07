@@ -19,7 +19,9 @@ Drake-distro includes an [Eclipse](http://www.eclipse.org/home/index.php) projec
 
 ### Setting up the tool chain and environment variables
 1. Right click on the newly imported drake-distro project and click Properties.
-1. TODO: set up configuration
+1. Navigate to C/C++ build.
+1. Click Manage Configurations...
+1. Select either drake-OSX or drake-linux, depending on your OS, and click Set Active.
 1. Under C/C++ Build > Environment, edit the environment variables highlighted in yellow below to match your system setup. [[images/eclipse/EclipseEnvironment.png]]
     * `GRB_LICENSE_FILE`: set to the location of your Gurobi License file.
     * `GTK_INCLUDE_PATH`: set to location of GTK header files. Usually either `/usr/include/gtk-2.0` (Linux) or `/usr/local/include/gtk-2.0` (OSX).
