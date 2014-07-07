@@ -11,7 +11,7 @@ Drake-distro includes an [Eclipse](http://www.eclipse.org/home/index.php) projec
     1. Expand CDT Optional Features and locate C/C++ LLVM-Family Compiler Build Support. If you can't find it, it may be hidden because it is already installed. Verify this by unchecking 'Hide items that are already installed'. Select, install, and restart Eclipse.
 
 ### Importing the Eclipse project file
-1. Open the C/C++ perspective [[images/eclipse/OpenCPerspective.png]]
+1. Open the C/C++ perspective [[images/eclipse/OpenCPerspective.png]].
 1. Click File > Import...
 1. Select General > Existing Projects into Workspace and click Next.
 1. Select the directory where you cloned drake-distro. Leave all other settings to their defaults.
@@ -22,13 +22,13 @@ Drake-distro includes an [Eclipse](http://www.eclipse.org/home/index.php) projec
 1. Navigate to C/C++ build. Click Manage Configurations... Select either drake-OSX or drake-linux, depending on your OS, and click Set Active. [ [[images/eclipse/ManageConfiguration.png]] ](images/eclipse/ManageConfiguration.png)
 
 ### Setting string substitution variables
-1. You may have to change your environment variables to match your system setup. Under C/C++ Build > Environment, edit the environment variables highlighted in yellow. [ [[images/eclipse/EclipseEnvironment.png]] ](images/eclipse/EclipseEnvironment.png)
+1. Click Help > Preferences... (Linux) or Eclipse > Preferences (OSX).
+1. Navigate to Run/Debug > String Substitution in the tree.
+1. Create the following string substitution variables:
     * `GRB_LICENSE_FILE`: set to the location of your Gurobi License file.
-    * `GTK_INCLUDE_PATH`: set to location of GTK header files. Usually either `/usr/include/gtk-2.0` (Linux) or `/usr/local/include/gtk-2.0` (OSX).
     * `JAVA_HOME`: set to JDK/JRE location.
     * `MATLAB_ROOT`: set to location of Matlab installation.
-    * `PATH`: set to whatever your `PATH` is when you build drake from the command line.
-    * `PKG_CONFIG_PATH`: set to whatever your `PKG_CONFIG_PATH` is when you build drake from the command line.
+[ [[images/eclipse/StringSubstitutionVariables.png]] ](images/eclipse/StringSubstitutionVariables.png)
 
 ### Importing formatter settings
 1. Right click on the drake-distro project and click Properties.
