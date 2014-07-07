@@ -34,3 +34,6 @@ Drake-distro includes an [Eclipse](http://www.eclipse.org/home/index.php) projec
 1. Right click on the drake-distro project and click Properties.
 1. Navigate to C/C++ General > Formatter.
 1. Click Import... Select `eclipse-formatter-settings.xml` and click Open.
+
+### Building Drake from Eclipse
+Two make targets (`clean` and `all` are set up) in the Make Target view, which can be run by double clicking on them. Alternatively, use Project > Clean... and Project > Build all.
