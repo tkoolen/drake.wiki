@@ -1,0 +1,21 @@
+Drake-distro includes an [Eclipse](http://www.eclipse.org/home/index.php) project file, making it easy to use the Eclipse IDE for Drake C/C++ development. This guide describes how to set up Drake in Eclipse and has been tested with Eclipse Luna.
+
+### Installing Eclipse
+1. Go to http://www.eclipse.org/downloads/. Download the version of 'Eclipse IDE for C/C++ Developers' that matches your operating system and architecture. Alternatively, if Eclipse is already installed, [Install the C/C++ Development Tooling (CDT)](http://www.eclipse.org/cdt/downloads.php) (using Help > Install New Software...).
+1. There is no installer, so just extract the contents of the .zip file to the desired installation directory.
+1. Start Eclipse.
+1. Eclipse will prompt for a workspace location. Select or create any folder **except** the folder that contains your clone of drake-distro.
+1. Close the welcome tab. If you ever need it again, you can find it under Help > Welcome.
+1. If your operating system is OSX, install the C/C++ LLVM-Family Compiler Build Support plugin:
+    1. Help > Install New Software...
+    1. Work with the CDT update site that matches your version of Eclipse ([found here](http://www.eclipse.org/cdt/downloads.php))
+    1. Expand CDT Optional Features and locate C/C++ LLVM-Family Compiler Build Support. If you can't find it, it may be hidden because it is already installed. Verify this by unchecking 'Hide items that are already installed'. Select, install, and restart Eclipse.
+
+### Importing the Eclipse project file
+1. Open the C/C++ perspective
+1. Click File > Import...
+1. Select General > Existing Projects into Workspace and click Next.
+1. Select the directory where you cloned drake-distro. Leave all other settings to their defaults
+1. Click Finish.
+
+### Changing environment variables to match your system
