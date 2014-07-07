@@ -21,7 +21,7 @@ Drake-distro includes an [Eclipse](http://www.eclipse.org/home/index.php) projec
 1. Right click on the newly imported drake-distro project and click Properties.
 1. Navigate to C/C++ build. Click Manage Configurations... Select either drake-OSX or drake-linux, depending on your OS, and click Set Active. [ [[images/eclipse/ManageConfiguration.png]] ](images/eclipse/ManageConfiguration.png)
 
-### Setting string substitution variables
+### Setting Eclipse preferences
 1. Click Help > Preferences... (Linux) or Eclipse > Preferences (OSX).
 1. Navigate to Run/Debug > String Substitution in the tree.
 1. Create the following string substitution variables:
@@ -29,6 +29,8 @@ Drake-distro includes an [Eclipse](http://www.eclipse.org/home/index.php) projec
     * `JAVA_HOME`: set to JDK/JRE location.
     * `MATLAB_ROOT`: set to location of Matlab installation.
 [ [[images/eclipse/StringSubstitutionVariables.png]] ](images/eclipse/StringSubstitutionVariables.png)
+1. Navigate to C/C++ > Indexer.
+1. Under 'Build configuration for the indexer', select 'Use active build configuration'.
 
 ### Importing formatter settings
 1. Right click on the drake-distro project and click Properties.
