@@ -37,3 +37,8 @@ Drake-distro includes an [Eclipse](http://www.eclipse.org/home/index.php) projec
 
 ### Building Drake from Eclipse
 Two make targets (`clean` and `all` are set up) in the Make Target view, which can be run by double clicking on them. Alternatively, use Project > Clean... and Project > Build all.
+
+### Debugging .mex files
+For each OS, two debug configurations are provided:
+* drake-distro debug ${OS}: starts the Matlab GUI, allowing you to run Matlab code.
+* drake-distro debug ${OS} nojvm: starts Matlab with the program argument `-nojvm`. In this mode, Matlab runs in the command line and starts faster. However, certain features that rely on Java may not be available.
