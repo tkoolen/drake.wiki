@@ -24,7 +24,7 @@ Drake-distro includes an [Eclipse](http://www.eclipse.org/home/index.php) projec
 ### Setting Eclipse preferences
 1. Click Help > Preferences... (Linux) or Eclipse > Preferences (OSX).
 1. Navigate to Run/Debug > String Substitution in the tree.
-1. Create the following string substitution variables:
+1. Create the following string substitution variables (make sure there are no newlines or other whitespace characters in the paths):
     * `GRB_LICENSE_FILE`: set to the location of your Gurobi License file.
     * `JAVA_HOME`: set to JDK/JRE location.
     * `MATLAB_ROOT`: set to location of Matlab installation.
