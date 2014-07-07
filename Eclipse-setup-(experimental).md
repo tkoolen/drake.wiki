@@ -1,4 +1,4 @@
-Drake-distro includes an [Eclipse](http://www.eclipse.org/home/index.php) project file, making it easy to use the Eclipse IDE for Drake C/C++ development. This guide describes how to set up Drake in Eclipse and has been tested with Eclipse Luna. It is assumed that drake-distro is [already installed.](Installation-and-QuickStart)
+Drake-distro includes an [Eclipse](http://www.eclipse.org/home/index.php) project file, making it easy to use the Eclipse IDE for Drake C/C++ development. This guide describes how to set up Drake in Eclipse and has been tested with Eclipse Luna. It is assumed that drake-distro is [already installed.](Installation-and-QuickStart) Eclipse support is currently experimental and only available on Linux and OSX.
 
 ### Installing Eclipse
 1. Go to http://www.eclipse.org/downloads/. Download the version of 'Eclipse IDE for C/C++ Developers' that matches your operating system and architecture. Alternatively, if Eclipse is already installed, [Install the C/C++ Development Tooling (CDT)](http://www.eclipse.org/cdt/downloads.php) (using Help > Install New Software...).
@@ -17,9 +17,11 @@ Drake-distro includes an [Eclipse](http://www.eclipse.org/home/index.php) projec
 1. Select the directory where you cloned drake-distro. Leave all other settings to their defaults.
 1. Click Finish.
 
-### Setting up the tool chain and environment variables
+### Setting up the tool chain
 1. Right click on the newly imported drake-distro project and click Properties.
-1. Navigate to C/C++ build. Click Manage Configurations... Select either drake-OSX or drake-linux, depending on your OS, and click Set Active. [[images/eclipse/ManageConfiguration.png]](images/eclipse/ManageConfiguration.png)
+1. Navigate to C/C++ build. Click Manage Configurations... Select either drake-OSX or drake-linux, depending on your OS, and click Set Active. [ [[images/eclipse/ManageConfiguration.png]] ](images/eclipse/ManageConfiguration.png)
+
+### Setting string substitution variables
 1. You may have to change your environment variables to match your system setup. Under C/C++ Build > Environment, edit the environment variables highlighted in yellow. [ [[images/eclipse/EclipseEnvironment.png]] ](images/eclipse/EclipseEnvironment.png)
     * `GRB_LICENSE_FILE`: set to the location of your Gurobi License file.
     * `GTK_INCLUDE_PATH`: set to location of GTK header files. Usually either `/usr/include/gtk-2.0` (Linux) or `/usr/local/include/gtk-2.0` (OSX).
