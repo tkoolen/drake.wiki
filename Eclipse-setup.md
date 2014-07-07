@@ -6,4 +6,8 @@ Drake-distro includes an [Eclipse](http://www.eclipse.org/home/index.php) projec
 1. Start Eclipse.
 1. Eclipse will prompt for a workspace location. Select or create a folder that will contain all the code.
 1. Close the welcome tab. If you ever need it again, you can find it under Help > Welcome.
+1. If your operating system is OSX, install the C/C++ LLVM-Family Compiler Build Support plugin:
+    1. Help > Install New Software...
+    1. Work with the CDT update site that matches your version of Eclipse ([found here](http://www.eclipse.org/cdt/downloads.php))
+    1. Expand CDT Optional Features and locate C/C++ LLVM-Family Compiler Build Support. If you can't find it, it may be hidden because it is already installed. Verify this by unchecking 'Hide items that are already installed'. Select, install, and restart Eclipse.
 
