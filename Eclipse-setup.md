@@ -12,7 +12,7 @@ Drake-distro includes an [Eclipse](http://www.eclipse.org/home/index.php) projec
     1. Expand CDT Optional Features and locate C/C++ LLVM-Family Compiler Build Support. If you can't find it, it may be hidden because it is already installed. Verify this by unchecking 'Hide items that are already installed'. Select, install, and restart Eclipse.
 
 ### Importing the Eclipse project file
-1. Open the C/C++ perspective
+1. Open the C/C++ perspective [[images/eclipse/OpenCPerspective.png]]
 1. Click File > Import...
 1. Select General > Existing Projects into Workspace and click Next.
 1. Select the directory where you cloned drake-distro. Leave all other settings to their defaults
