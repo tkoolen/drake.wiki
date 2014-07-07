@@ -45,3 +45,7 @@ For each OS, two debug configurations are provided:
 
 To use the debug configurations:
 1. Click the drop down arrow next to the debug symbol and click the debug configuration of your choosing. [[images/eclipse/Debug1.png]]
+1. If Eclipse asks you to confirm a perspective switch, click Remember my decision, then click Yes.
+1. Click the Resume button twice (or press F8 twice). The Matlab GUI should come up.
+1. In Eclipse, Set a break point anywhere in your C code by double clicking in the gutter.
+1. In Matlab, run code that calls the C code as usual. Execution should be halted when the breakpoint is hit, allowing you to inspect variables in Eclipse. Note that it appears that breakpoints only work after you've run the function at least once.
