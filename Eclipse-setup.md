@@ -1,4 +1,4 @@
-Drake-distro includes an [Eclipse](http://www.eclipse.org/home/index.php) project file, making it easy to use the Eclipse IDE for Drake C/C++ development. This guide describes how to set up Drake in Eclipse and has been tested with Eclipse Luna.
+Drake-distro includes an [Eclipse](http://www.eclipse.org/home/index.php) project file, making it easy to use the Eclipse IDE for Drake C/C++ development. This guide describes how to set up Drake in Eclipse and has been tested with Eclipse Luna. It is assumed that drake-distro is [already installed.](Installation-and-QuickStart)
 
 ### Installing Eclipse
 1. Go to http://www.eclipse.org/downloads/. Download the version of 'Eclipse IDE for C/C++ Developers' that matches your operating system and architecture. Alternatively, if Eclipse is already installed, [Install the C/C++ Development Tooling (CDT)](http://www.eclipse.org/cdt/downloads.php) (using Help > Install New Software...).
@@ -22,3 +22,4 @@ Drake-distro includes an [Eclipse](http://www.eclipse.org/home/index.php) projec
 1. Right click on the newly imported drake-distro project and click Properties.
 1. TODO: set up configuration
 1. Under C/C++ Build > Environment, edit the environment variables highlighted in yellow below to match your system setup. [[images/eclipse/EclipseEnvironment.png]]
+    * `GRB_LICENSE_FILE`: set to the location of your Gurobi License file
