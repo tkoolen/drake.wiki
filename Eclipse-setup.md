@@ -15,7 +15,10 @@ Drake-distro includes an [Eclipse](http://www.eclipse.org/home/index.php) projec
 1. Open the C/C++ perspective [[images/eclipse/OpenCPerspective.png]]
 1. Click File > Import...
 1. Select General > Existing Projects into Workspace and click Next.
-1. Select the directory where you cloned drake-distro. Leave all other settings to their defaults
+1. Select the directory where you cloned drake-distro. Leave all other settings to their defaults.
 1. Click Finish.
 
-### Changing environment variables to match your system
+### Setting up the Tool Chain and environment variables
+1. Right click on the newly imported drake-distro project and click Properties.
+1. TODO: set up configuration
+1. Under C/C++ Build > Environment, edit the environment variables highlighted in yellow below to match your system setup. [[images/eclipse/EclipseEnvironment.png]]
