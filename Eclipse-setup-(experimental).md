@@ -31,6 +31,7 @@ Drake-distro includes an [Eclipse](http://www.eclipse.org/home/index.php) projec
 [ [[images/eclipse/StringSubstitutionVariables.png]] ](images/eclipse/StringSubstitutionVariables.png)
 1. Navigate to C/C++ > Indexer.
 1. Under 'Build configuration for the indexer', select 'Use active build configuration'.
+1. Click OK.
 
 ### Importing formatter settings
 1. Right click on the drake-distro project and click Properties.
