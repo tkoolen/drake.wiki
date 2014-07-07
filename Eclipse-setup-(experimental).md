@@ -44,6 +44,7 @@ For each OS, two debug configurations are provided:
 * drake-distro debug ${OS} nojvm: starts Matlab with the program argument `-nojvm`. In this mode, Matlab runs in the command line and starts faster. However, certain features that rely on Java may not be available.
 
 To use the debug configurations:
+
 1. Click the drop down arrow next to the debug symbol and click the debug configuration of your choosing. [[images/eclipse/Debug1.png]]
 1. If Eclipse asks you to confirm a perspective switch, click Remember my decision, then click Yes.
 1. Click the Resume button twice (or press F8 twice). The Matlab GUI should come up.
