@@ -17,8 +17,13 @@ Drake-distro includes an [Eclipse](http://www.eclipse.org/home/index.php) projec
 1. Select the directory where you cloned drake-distro. Leave all other settings to their defaults.
 1. Click Finish.
 
-### Setting up the Tool Chain and environment variables
+### Setting up the tool chain and environment variables
 1. Right click on the newly imported drake-distro project and click Properties.
 1. TODO: set up configuration
 1. Under C/C++ Build > Environment, edit the environment variables highlighted in yellow below to match your system setup. [[images/eclipse/EclipseEnvironment.png]]
-    * `GRB_LICENSE_FILE`: set to the location of your Gurobi License file
+    * `GRB_LICENSE_FILE`: set to the location of your Gurobi License file.
+    * `GTK_INCLUDE_PATH`: set to location of GTK header files. Usually either `/usr/include/gtk-2.0` (Linux) or `/usr/local/include/gtk-2.0` (OSX).
+    * `JAVA_HOME`: set to JDK/JRE location.
+    * `MATLAB_ROOT`: set to location of Matlab installation.
+    * `PATH`: set to whatever your `PATH` is when you build drake from the command line.
+    * `PKG_CONFIG_PATH`: set to whatever your `PKG_CONFIG_PATH` is when you build drake from the command line.
