@@ -50,3 +50,5 @@ Since we currently don't have an up to date style guide, this is kind of up to y
 1. Once CLion is done building and you're in the Debug pane, click the Debugger tab and then the LLDB subtab.
 1. Enter the following: `process handle -p true -n false -s false SIGSEGV SIGBUS` (taken from http://www.mathworks.com/help/matlab/matlab_external/debugging-on-mac-platforms.html) and hit enter.
 1. Click Resume Program (play button) twice. Matlab should start up. Once it's started, you can run whatever Matlab code you like. You can set breakpoints in the C++ code in CLion, and if that code is called from Matlab and the breakpoint is hit, you'll be able to step through in CLion and inspect variables.
+
+Note: if Matlab asks for activation, you'll need to copy the license (.lic) file from ~/.matlab/R2014b_licenses (or whatever version of Matlab you have) to the licenses subfolder of your Matlab installation (e.g. /Applications/MATLAB_R2014b.app/licenses). If the licenses subfolder does not exist, create it.
