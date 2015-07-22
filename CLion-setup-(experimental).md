@@ -45,6 +45,7 @@ Since we currently don't have an up to date style guide, this is kind of up to y
 1. For Executable, click on the drop-down menu, scroll all the way down and click Select Other...
 1. Browse to your Matlab executable. For OSX you can just use Applications/MATLAB_R2014a.app or something similar.
 1. As the working directory, use /Users/twan/code/drake-distro/drake (adapted to your system)
+1. Under Environment Variables, add a variable GRB_LICENSE_FILE and set it to the absolute path of your Gurobi license file. If you don't do this, Gurobi will not be able to find the license file since Gurobi relies on either the GRB_LICENSE_FILE or the HOME environment variable (if the license file is in the default location) to find it.
 1. Leave everything else as is. Click OK to save the Run/Debug Configuration.
 1. Click Run > Debug Matlab.
 1. Once CLion is done building and you're in the Debug pane, click the Debugger tab and then the LLDB subtab.
