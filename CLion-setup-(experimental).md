@@ -15,7 +15,7 @@ We'll set up CLion to build Drake only. The dependencies will just be built from
 1. Browse to Build, Execution, Deployment > CMake
 1. Under CMake Options, fill in `-D CMAKE_INSTALL_PREFIX=/Users/twan/code/drake-distro/build` or whatever the path to your drake-distro build folder may be.
 1. Under Build Output Path, fill in `pod-build`
-1. Click OK. CLion will take about a minute to reload the CMake Project. If everything is in order, there should only be a warning in the CMake Problems pane regarding Policy CMP0042 not being set. For fun, check out the CMake Cache pane too by the way; it's pretty handy.
+1. Click OK. CLion will take about a minute to reload the CMake Project. If everything is in order, there should be no errors or warnings. For fun, check out the CMake Cache pane too by the way; it's pretty handy.
 1. If CLion asks you about unregistered VCS roots, you can just add them.
 
 ### Building
