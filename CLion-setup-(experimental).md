@@ -1,7 +1,7 @@
-This guide describes how to set up Drake in the new JetBrains CLion IDE and has been tested with CLion EAP 141.1935. It is assumed that drake-distro is [already installed.](Installation-and-QuickStart) CLion support is currently experimental. I wrote this guide based on my OSX setup. I tried it on Ubuntu, and CLion got stuck loading the CMake Project forever on my machine. But maybe it will work for you.
+This guide describes how to set up Drake in the new JetBrains CLion IDE and has been tested with CLion 1.1. It is assumed that drake-distro is [already installed.](Installation-and-QuickStart) CLion support is currently experimental. I wrote this guide based on my OSX setup. I tried it on Ubuntu, and CLion got stuck loading the CMake Project forever on my machine. But maybe it will work for you.
 
 ### Installing CLion
-1. Go to http://confluence.jetbrains.com/display/CLION/Early+Access+Program. Download the EAP (Early Access Program) version of CLion. As opposed to the latest official release, the EAP version has lldb support, which allows you to debug mex files in OSX. For OSX, choose the version with bundled custom JDK.
+1. Go to https://www.jetbrains.com/clion/download/. Download the latest version of CLion. For OSX, choose the version with bundled custom JDK.
 1. Install CLion. Exact steps depend on your platform, but it's straightforward. Just using defaults for everything is fine. You now have a 30-day trial version of CLion. Either try it out as is, or get a free academic license [here](https://www.jetbrains.com/shop/eform/students).
 
 ### Setting up Drake in CLion
