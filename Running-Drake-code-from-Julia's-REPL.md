@@ -17,9 +17,9 @@ Create a file called `drake.jl` with the following contents:
 ```julia
 using Cxx
 const drake_install_dir = "/Users/twan/code/drake-distro/build/install" # adapt this to your setup
-addHeaderDir(drake_distro_path * "/include/eigen3", kind = C_System)
-addHeaderDir(drake_distro_path * "/include", kind = C_System)
-Libdl.dlopen(drake_distro_path * "/lib/libdrakeRBM.dylib")
+addHeaderDir(drake_install_dir * "/include/eigen3", kind = C_System)
+addHeaderDir(drake_install_dir * "/include", kind = C_System)
+Libdl.dlopen(drake_install_dir * "/lib/libdrakeRBM.dylib")
 cxxinclude("drake/systems/plants/RigidBodyTree.h")
 ```
 
