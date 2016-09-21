@@ -35,7 +35,7 @@ Now **type "<" in the REPL to enter C++ mode**. You can then try the following e
 ## Example 1: creating a `RigidBodyTree` and transforming a point to world frame ##
 Enter the following code line by line (making sure that the REPL is in C++ mode):
 ```c++
-RigidBodyTree tree("/Users/twan/code/drake-distro/drake/examples/Atlas/urdf/atlas_minimal_contact.urdf", drake::systems::plants::joints::kQuaternion);
+RigidBodyTree tree("/Users/twan/code/drake-distro/drake/examples/Atlas/urdf/atlas_minimal_contact.urdf", drake::systems::plants::joints::kQuaternion); // adapt to your setup
 auto q = tree.getZeroConfiguration();
 auto cache = tree.doKinematics(q);
 Eigen::Vector3d p;
